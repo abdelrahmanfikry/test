@@ -1,0 +1,7 @@
+/* هوية الموقع ده بس — باقي الشكل في quiz-engine.css */
+:root,[data-color=default]{--bg:#f0f1f4;--panel:#ffffff;--ink:#1c1b22;--muted:#57555f;--line:#cbcad3;--field:#7f7d89;--brick:#d3d2db;--accent:#9c1857;--on-accent:#ffffff}
+[data-mode=dark],[data-mode=dark] [data-color=default]{--bg:#18171b;--panel:#252329;--ink:#f2f0f5;--muted:#aeabb8;--line:#3f3c46;--field:#807d8a;--brick:#393640;--accent:#ff97bd;--on-accent:#36051b}
+/* ورق رسم بياني — نسخة التجارب */
+body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+:root{--grid:#dfe1e8}[data-mode=dark]{--grid:#222026}
+body .hero h1{font-size:clamp(2rem,8vw,3.6rem)}
